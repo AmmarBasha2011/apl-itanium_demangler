@@ -1,0 +1,20 @@
+{
+  "name": "itanium_demangler",
+  "package": "itanium-demangler",
+  "version": "1.0.0",
+  "title": "مكتبة itanium_demangler — مكتبة itanium_demangler للغة APL للغة APL",
+  "description": "مكتبة itanium_demangler للغة APL. كلمات عربية للغة APL تلف حزمة itanium_demangler.",
+  "entry": "itanium_demangler_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "itanium-demangler"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "itanium_demangler"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-itanium_demangler"
+}

@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة itanium_demangler للغة APL
 
 مكتبة itanium_demangler للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `itanium_demangler`.
